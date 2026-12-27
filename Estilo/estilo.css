@@ -54,7 +54,7 @@ body {
 }
 @media (max-width: 800px) {
   h2{
-    font-size: 1em; 
+    font-size: 1.1em; 
   }
 }
 @media (max-width: 800px) {
@@ -62,5 +62,10 @@ body {
     margin-top: 10px;
     margin-bottom: 10px;
     font-size: 0.8em; 
+  }
+}
+@media (max-width: 800px) {
+  input{
+    width: 100px 
   }
 }
